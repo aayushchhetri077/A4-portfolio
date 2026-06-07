@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Newsletter Signup</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body onload="showWelcomeMessage()">
+<header><h1>FutureMind Academy Ltd.</h1><p>Newsletter Signup Form</p></header>
+<nav>
+    <a href="index.html">Home</a>
+    <a href="resume.html">Resume</a>
+    <a href="web-development.html">Web Development</a>
+    <a href="communication.html">Communication</a>
+    <a href="customer-service.html">Customer Service</a>
+    <a href="problem-solving.html">Problem Solving</a>
+    <a href="javascriptpage.html">Newsletter Form</a>
+    <img class="logo" src="images/logo.png" alt="FutureMind Academy logo">
+</nav>
+<main>
+<form action="process.html" method="post" onsubmit="return validateSignupForm()">
+    <p><span class="required">*</span> Required data must be completed before submitting the form.</p>
+    <fieldset>
+        <legend>Personal Details</legend>
+        <label for="firstName">First Name <span class="required">*</span></label>
+        <input type="text" id="firstName" name="firstName" maxlength="60" size="60" placeholder="Enter your first name">
+        <label for="lastName">Last Name <span class="required">*</span></label>
+        <input type="text" id="lastName" name="lastName" maxlength="60" size="60" placeholder="Enter your last name">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" maxlength="60" size="60" placeholder="example@email.com">
+    </fieldset>
+    <fieldset class="choice">
+        <legend>Age Range</legend>
+        <label><input type="radio" name="age" value="15-25"> 15-25</label>
+        <label><input type="radio" name="age" value="26-35"> 26-35</label>
+        <label><input type="radio" name="age" value="36-45"> 36-45</label>
+        <label><input type="radio" name="age" value="46-55"> 46-55</label>
+        <label><input type="radio" name="age" value="55+"> 55+</label>
+    </fieldset>
+    <fieldset class="choice">
+        <legend>Services of Interest</legend>
+        <label><input type="checkbox" name="services" value="web-design"> Web Design Workshops</label>
+        <label><input type="checkbox" name="services" value="online-tutoring"> Online Tutoring</label>
+        <label><input type="checkbox" name="services" value="career-coaching"> Career Coaching</label>
+        <label><input type="checkbox" name="services" value="digital-literacy"> Digital Literacy Training</label>
+        <label><input type="checkbox" name="services" value="elearning-support"> E-learning Support</label>
+    </fieldset>
+    <fieldset>
+        <legend>Comments</legend>
+        <label for="message">Tell us what information you want to receive</label>
+        <textarea id="message" name="message" cols="60" rows="3" placeholder="Write your message here"></textarea>
+    </fieldset>
+    <input type="submit" value="Submit Signup">
+    <input type="reset" value="Reset Form">
+</form>
+</main>
+<footer><p>&copy; 2026 FutureMind Academy Ltd.</p></footer>
+</body></html>

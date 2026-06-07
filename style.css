@@ -1,0 +1,176 @@
+/* A4 Portfolio Website - External CSS
+   Student: Ayush Chhetri
+   Purpose: Reusable styling for all pages in the electronic work portfolio. */
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: Arial, Verdana, sans-serif;
+    background-color: #f4f7fb;
+    color: #243447;
+    line-height: 1.6;
+}
+
+header {
+    background: #1f5f99;
+    color: white;
+    padding: 24px 8%;
+    text-align: center;
+}
+
+nav {
+    background-color: #143d63;
+    padding: 12px 8%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 10px;
+    border-radius: 6px;
+}
+
+nav a:hover {
+    background-color: #2f7dbe;
+}
+
+.logo {
+    margin-left: auto;
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+    background: white;
+    border-radius: 50%;
+    padding: 4px;
+}
+
+main {
+    width: 84%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+.card {
+    background-color: white;
+    padding: 24px;
+    margin-bottom: 24px;
+    border-radius: 14px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 280px;
+    gap: 24px;
+    align-items: center;
+}
+
+.hero img, .project-img {
+    max-width: 100%;
+    border-radius: 12px;
+    border: 1px solid #d9e2ec;
+}
+
+h1, h2, h3 { color: #173b5f; }
+header h1, header h2, header p { color: white; }
+
+.button, button, input[type="submit"], input[type="reset"] {
+    display: inline-block;
+    border: none;
+    background-color: #1f5f99;
+    color: white;
+    padding: 11px 16px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover, .button:hover, input[type="submit"]:hover, input[type="reset"]:hover {
+    background-color: #143d63;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 18px;
+}
+
+.skill-box {
+    background-color: #eef6ff;
+    border-left: 5px solid #1f5f99;
+    padding: 18px;
+    border-radius: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 14px;
+}
+
+th, td {
+    border: 1px solid #bcccdc;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #1f5f99;
+    color: white;
+}
+
+form {
+    background-color: white;
+    padding: 24px;
+    border-radius: 14px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+fieldset {
+    border: 1px solid #bcccdc;
+    border-radius: 10px;
+    margin-bottom: 18px;
+    padding: 18px;
+}
+
+legend { font-weight: bold; color: #173b5f; }
+
+label { display: block; margin-top: 12px; font-weight: bold; }
+
+input[type="text"], input[type="email"], textarea {
+    width: 100%;
+    max-width: 620px;
+    padding: 10px;
+    border: 1px solid #9fb3c8;
+    border-radius: 7px;
+    margin-top: 4px;
+}
+
+.choice label {
+    font-weight: normal;
+    display: block;
+    margin-top: 8px;
+}
+
+.required { color: #b00020; font-weight: bold; }
+
+footer {
+    text-align: center;
+    background-color: #143d63;
+    color: white;
+    padding: 18px;
+    margin-top: 40px;
+}
+
+@media (max-width: 760px) {
+    .hero { grid-template-columns: 1fr; }
+    .logo { margin-left: 0; }
+    main { width: 92%; }
+}
